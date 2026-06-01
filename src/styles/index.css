@@ -9,3 +9,9 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+.selected {
+    box-shadow:
+        0 0 50px #ffec44,
+        0 0 100px rgba(255, 80, 80, 0.8),
+        inset 0 10px 25px rgba(255, 255, 255, 0.9);
+}
